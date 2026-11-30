@@ -940,6 +940,20 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "Jellybeam"
+    targets: [AndroidTV]
+    oss: https://github.com/packetinspector/jellybeam
+    website: https://jellybeam.app
+    official: false
+    beta: false
+    price:
+      free: true
+      paid: false
+    downloads:
+      - type: github
+        owner: packetinspector
+        repo: jellybeam
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
