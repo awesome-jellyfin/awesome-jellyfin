@@ -567,6 +567,23 @@ clients:
         label: Microsoft Store
         url: https://apps.microsoft.com/detail/9nb0h051m4v4
 
+  - name: "Momoka"
+    targets: [Windows]
+    oss: https://github.com/cudamin/Momoka
+    website: https://yuanshenqidon.dpdns.org
+    official: false
+    beta: false
+    price:
+      free: true
+      paid: false
+    downloads:
+      - type: github
+        owner: cudamin
+        repo: Momoka
+      - type: shield
+        label: Microsoft Store
+        url: https://apps.microsoft.com/detail/9NQJL7K0H8X0
+
   - name: "JellyRock"
     targets: [Roku]
     oss: https://github.com/jellyrock/jellyrock
