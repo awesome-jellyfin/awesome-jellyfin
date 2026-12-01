@@ -319,6 +319,17 @@ clients:
       - type: google-play
         id: app.symfonik.music.player
 
+  - name: "Audex"
+    targets: [Android, AndroidTV]
+    types: [Music]
+    official: false
+    website: https://kymonic.com/audex/
+    price:
+      paid: true
+    downloads:
+      - type: google-play
+        id: com.audex
+
   - name: "Jellyflix"
     targets: [Android, iOS, Windows, Linux, macOS, Browser]
     official: false
