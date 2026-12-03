@@ -940,6 +940,19 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "Lantern"
+    targets: [Browser, WebOS]
+    oss: https://github.com/Bouliw/lantern
+    official: false
+    beta: false
+    price:
+      free: true
+      paid: false
+    downloads:
+      - type: github
+        owner: Bouliw
+        repo: lantern
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
