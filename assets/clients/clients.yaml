@@ -940,6 +940,18 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: Musian
+    targets: [Android]
+    types: [Music]
+    official: false
+    website: https://musian.ctmcapital.fr
+    price:
+      free: true
+      paid: true
+    downloads:
+      - type: google-play
+        id: com.musian.app
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
