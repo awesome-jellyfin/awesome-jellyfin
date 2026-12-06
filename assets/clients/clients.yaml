@@ -940,6 +940,16 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "Zerk Play"
+    targets: [Windows, Linux, Android, AndroidTV]
+    oss: https://github.com/florinp93/Zerk-Play-2.0
+    official: false
+    beta: true
+    downloads:
+      - type: github
+        owner: florinp93
+        repo: Zerk-Play-2.0
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
