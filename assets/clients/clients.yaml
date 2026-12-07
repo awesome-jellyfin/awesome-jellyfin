@@ -940,6 +940,21 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "Kinefin"
+    targets: [Linux]
+    oss: https://github.com/the-beper/Kinefin
+    official: false
+    price:
+      free: true
+      paid: false
+    downloads:
+      - type: github
+        owner: the-beper
+        repo: Kinefin
+      - type: shield
+        icon: Flatpak
+        url: https://the-beper.github.io/Kinefin/kinefin.flatpakref
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
