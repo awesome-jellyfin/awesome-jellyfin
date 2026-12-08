@@ -940,6 +940,19 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: KFIN
+    targets: [AndroidTV]
+    oss: https://github.com/kad-lex/kfin-androidtv
+    official: false
+    beta: true
+    price:
+      free: true
+      paid: false
+    downloads:
+      - type: github
+        owner: kad-lex
+        repo: kfin-androidtv
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
