@@ -940,6 +940,24 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "Patina"
+    targets: [Windows, macOS, Linux]
+    oss: https://github.com/jzbz/patina
+    website: https://patina.video/
+    official: false
+    price:
+      free: true
+      paid: false
+    downloads:
+      - type: github
+        owner: jzbz
+        repo: patina
+      - type: shield
+        label: FlatPark
+        content: Flatpak
+        color: blue
+        url: https://flatpark.org/apps/video.patina.Patina
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
