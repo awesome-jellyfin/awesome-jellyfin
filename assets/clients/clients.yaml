@@ -217,6 +217,16 @@ clients:
       - type: flathub
         package: io.github.dweymouth.supersonic
 
+  - name: "sonora-tui"
+    targets: [Windows, Linux, macOS]
+    types: [Music]
+    oss: https://github.com/ColinTenaguillo/sonora-tui
+    official: false
+    downloads:
+      - type: github
+        owner: ColinTenaguillo
+        repo: sonora-tui
+
   - name: "Tauon Music Box"
     targets: [Windows, Linux]
     types: [Music]
