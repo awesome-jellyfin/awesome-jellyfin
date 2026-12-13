@@ -940,6 +940,22 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "Platterhead"
+    targets: [iOS]
+    types: [Music]
+    oss: https://github.com/johnarleyburns/parso-tonearm
+    website: https://johnarleyburns.github.io/parso-tonearm/
+    official: false
+    beta: true
+    price:
+      free: true
+      paid: false
+    downloads:
+      - type: github
+        owner: johnarleyburns
+        repo: parso-tonearm
+        url: https://github.com/johnarleyburns/parso-tonearm
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
