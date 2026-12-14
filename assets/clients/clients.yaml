@@ -940,6 +940,21 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "Dither"
+    targets: [iOS, Android]
+    types: [Music]
+    website: https://dither.one/
+    official: false
+    beta: false
+    price:
+      free: true
+      paid: true
+    downloads:
+      - type: app-store
+        id: "6841310314"
+      - type: google-play
+        id: one.dither.app
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
