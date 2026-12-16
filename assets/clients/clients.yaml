@@ -946,11 +946,12 @@ clients:
     oss: https://github.com/johnarleyburns/parso-tonearm
     website: https://johnarleyburns.github.io/parso-tonearm/
     official: false
-    beta: true
     price:
       free: true
       paid: false
     downloads:
+      - type: app-store
+        id: "6787837058"
       - type: github
         owner: johnarleyburns
         repo: parso-tonearm
