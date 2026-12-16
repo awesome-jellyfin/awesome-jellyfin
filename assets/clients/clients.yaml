@@ -941,7 +941,7 @@ clients:
         url: https://testflight.apple.com/join/XDc6gVXc
 
   - name: "Zerk Play"
-    targets: [Windows, Linux, Android, AndroidTV]
+    targets: [Windows, Linux, AndroidTV]
     website: https://zerk.digital/
     oss: https://github.com/florinp93/Zerk-Play-2.0
     official: false
