@@ -39,7 +39,7 @@
 - [Animated Covers](https://github.com/pa-philos/jellyfin-plugin-animated-covers) - Generates lightweight animated WebP movie covers and thumbnails with per-library scoping and static cover overwrite support.
 - [Bonfire](https://github.com/AHouseOfBards/Bonfire-JellyProfiles) - Adds per-user profiles with PINs and a "Who's watching?" screen, including profile sign-in from Android TV and other apps. `✅ JF12`
 - [Custom Cover Art](https://github.com/Bardesss/customcoverart) - A Jellyfin plugin for designing and applying custom cover art to your media libraries. `✅ JF12`
-- [DailySpotlight](https://github.com/MFerretti27/DailySpotlight) - Adds a row of daily movie and series picks to the legacy Jellyfin Web home screen. `✅ JF12`
+- [DailySpotlight](https://github.com/MFerretti27/DailySpotlight) - Adds a row of random daily movie and/or series picks to the Jellyfin home screen. `✅ JF12`
 - [HoverTrailer](https://github.com/Fovty/HoverTrailer) - Displays movie trailers on hover.
 - [InPlayerEpisodePreview](https://github.com/Namo2/InPlayerEpisodePreview) - Adds an episode list to the video player. `✅ JF12`
 - [jellyfin-editors-choice-plugin](https://github.com/lachlandcp/jellyfin-editors-choice-plugin) - Adds a Netflix-style, full-width content slider to the home page to feature selected content.
