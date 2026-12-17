@@ -940,6 +940,21 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "OpenPlayer"
+    targets: [Android, iOS]
+    types: [Music]
+    website: https://openplayer.org
+    official: false
+    beta: false
+    price:
+      free: true
+      paid: true
+    downloads:
+      - type: app-store
+        id: "6847341268"
+      - type: google-play
+        id: org.openplayer
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
