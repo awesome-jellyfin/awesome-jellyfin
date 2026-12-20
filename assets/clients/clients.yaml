@@ -940,6 +940,17 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "Native IPTV"
+    targets: [macOS, iOS, AppleTV]
+    website: https://nativetv.app
+    official: false
+    price:
+      free: true
+      paid: true
+    downloads:
+      - type: app-store
+        id: "6810691537"
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
