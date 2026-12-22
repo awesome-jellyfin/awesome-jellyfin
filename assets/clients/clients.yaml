@@ -839,6 +839,16 @@ clients:
       - type: app-store
         id: "6767241047"
 
+  - name: "SpiteTV"
+    targets: [AppleTV]
+    website: https://spitetv.com/
+    price:
+      free: true
+      paid: false
+    downloads:
+      - type: app-store
+        id: "6838958021"
+
   - name: "Jellyfin for Xbox"
     targets: [Xbox]
     oss: https://github.com/jellyfin/jellyfin-xbox
