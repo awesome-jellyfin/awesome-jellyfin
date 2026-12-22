@@ -929,6 +929,17 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "OpenPlayX"
+    targets: [Android, AndroidTV, AppleTV, iOS, Windows, macOS, Linux]
+    website: https://openplayx.com/
+    official: false
+    price:
+      free: true
+    downloads:
+      - type: github
+        owner: openplayx
+        repo: openplayx
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
