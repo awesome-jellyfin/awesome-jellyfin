@@ -4,7 +4,7 @@ owners:
 
 clients:
   - name: "AFinity"
-    targets: [Android]
+    targets: [AndroidTV, Android]
     oss: https://github.com/MakD/AFinity
     official: false
     beta: true
