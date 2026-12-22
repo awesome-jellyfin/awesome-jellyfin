@@ -1,0 +1,15 @@
+# yaml-language-server: $schema=../schema.json
+owners:
+  - MakD
+
+clients:
+  - name: "AFinity"
+    targets: [Android]
+    oss: https://github.com/MakD/AFinity
+    official: false
+    beta: true
+    website: https://afinity.vercel.app
+    downloads:
+      - type: github
+        owner: MakD
+        repo: AFinity
