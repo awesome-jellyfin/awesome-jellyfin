@@ -183,6 +183,14 @@ clients:
       - type: app-store
         id: "6475201956"
 
+  - name: "Plozz Player"
+    targets: [iOS, AppleTV]
+    website: https://plozz.app
+    oss: https://github.com/brandomoore/Plozz
+    downloads:
+      - type: app-store
+        id: "6782668147"
+
   - name: "MrMC"
     targets: [AppleTV]
     oss: https://github.com/MrMC/mrmc
