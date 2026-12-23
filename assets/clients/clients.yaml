@@ -151,6 +151,17 @@ clients:
       - type: app-store
         id: "1136220934"
 
+  - name: "Lumière"
+    targets: [iOS, AppleTV, macOS]
+    official: false
+    website: https://lumiere.artsvit.com/
+    price:
+      free: true
+      paid: true
+    downloads:
+      - type: app-store
+        id: "6830332402"
+
   - name: "Neptune"
     targets: [AppleTV]
     website: https://neptuneplayer.com/
