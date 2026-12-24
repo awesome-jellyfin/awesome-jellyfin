@@ -83,6 +83,7 @@
 ### ▶️ Playback
 
 <!-- sort list:plugins-playback -->
+- [FastSTRM](https://github.com/mmyysnd/Jellyfin-FastSTRM) - Skips redundant remote ffprobe calls for STRM files during playback when stream metadata is already available, with background and auto-probing support. `✅ JF12`
 - [intro-skipper](https://github.com/intro-skipper/intro-skipper) - Fingerprint audio to automatically detect intro and outro segments in Jellyfin. `✅ JF12`
 - [jellyfin-alexa-plugin](https://github.com/paoloantinori/jellyfin-alexa-plugin) - Alexa skill for voice-controlled playback across 17 locales, including live TV, audiobooks with resume, and photo slideshows on Echo Show.
 - [jellyfin-plugin-cinemamode](https://github.com/CherryFloors/jellyfin-plugin-cinemamode) - Enables Jellyfin's Cinema Mode with local trailers and pre-rolls.
