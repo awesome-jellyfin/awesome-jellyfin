@@ -261,15 +261,15 @@ Inspired by Flow, Zesty and Ultrachromic, with a large set of color schemes. [` 
 
 ## [JellyThemes](https://github.com/kingchenc/JellyThemes) by [kingchenc](https://github.com/kingchenc)
 
-Six dark themes, each with its own accent on a near-black background, from violet, gold, cyan and orange to gray on black and slate. Floating glass top bar with own icons, a jellyfish logo and styled menus. Works in every display mode of Jellyfin 12, including TVs. [` 🔵 Get this Theme `](https://github.com/kingchenc/JellyThemes)
+Six dark themes, each with its own accent on a near-black background, from gold, violet, cyan and orange to gray on black and slate. Floating glass top bar with own icons, a jellyfish logo and styled menus. Works in every display mode of Jellyfin 12, including TVs. [` 🔵 Get this Theme `](https://github.com/kingchenc/JellyThemes)
 
 <table>
   <tr>
     <td>
-      <img src="https://raw.githubusercontent.com/kingchenc/JellyThemes/main/Themes/Obsidian/assets/preview/Obsidian.png" />
+      <img src="https://raw.githubusercontent.com/kingchenc/JellyThemes/main/Themes/Solaris/assets/preview/Solaris.png" />
     </td>
     <td>
-      <img src="https://raw.githubusercontent.com/kingchenc/JellyThemes/main/Themes/Solaris/assets/preview/Solaris.png" />
+      <img src="https://raw.githubusercontent.com/kingchenc/JellyThemes/main/Themes/Obsidian/assets/preview/Obsidian.png" />
     </td>
   </tr>
 </table>
