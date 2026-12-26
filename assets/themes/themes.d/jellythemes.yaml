@@ -63,6 +63,8 @@ groups:
   - id: jellyfish
     label: Jellyfish
     description: The JellyThemes mascot.
+  - id: player
+    label: Video player
   - id: mobile
     label: Phones
   - id: login
@@ -413,7 +415,7 @@ settings:
         --jt-mascot-menu: 0;
       }
   - id: hide-mascot-loading
-    label: Hide it while loading
+    label: Hide it while a page loads
     description: Jellyfin's spinning circle instead.
     type: toggle
     group: jellyfish
@@ -432,6 +434,26 @@ settings:
     css: |-
       :root {
         --jt-mascot-covers: 0;
+      }
+  - id: jellyfin-player-icons
+    label: Jellyfin's icons
+    description: Instead of the theme's own.
+    type: toggle
+    group: player
+    default: false
+    css: |-
+      :root {
+        --jt-player-icons: 0;
+      }
+  - id: mascot-player
+    label: Jellyfish while a video loads
+    description: Instead of Jellyfin's spinning circle.
+    type: toggle
+    group: player
+    default: false
+    css: |-
+      :root {
+        --jt-mascot-player: 1;
       }
   - id: hide-mini-buttons
     label: Hide the small play button on cards
