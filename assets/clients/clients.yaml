@@ -82,6 +82,19 @@ clients:
         owner: jellyfin
         repo: jellyfin-kodi
 
+  - name: "Astra"
+    targets: [Vega]
+    website: https://watchastra.com/
+    official: false
+    price:
+      free: true
+      paid: false
+    downloads:
+      - type: shield
+        label: Amazon Appstore
+        content: ""
+        url: https://www.amazon.com/dp/B0H7QLTPWZ
+
   - name: "Jellyfin for Android"
     targets: [Android]
     oss: https://github.com/jellyfin/jellyfin-android
