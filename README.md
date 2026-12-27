@@ -208,6 +208,7 @@
 - [Anchorr](https://github.com/openVESSL/Anchorr) - Discord bot for Jellyfin media requests and new content notifications.
 - [AudioBookRequest](https://github.com/markbeep/AudioBookRequest) - Request management tool for audiobooks on Plex, Jellyfin, and Audiobookshelf.
 - [content-recommender](https://github.com/jeffersoncgo/content-recommender) - Suggests movies or TV shows from your library based on watch history.
+- [Hither](https://github.com/tomdebres/hither) - Android TV app for browsing, requesting, and approving movies and TV shows on a [Seerr](https://github.com/seerr-team/seerr) server.
 - [jellyfin-updoot](https://github.com/BobHasNoSoul/jellyfin-updoot) - Adds thumbs-up recommendations, per-item comments, and a "recommended by users" page.
 - [List-Sync](https://github.com/Woahai321/list-sync) - Automatically import movies and TV shows from IMDB or Trakt lists into [Seerr](https://github.com/seerr-team/seerr). `🔹 Beta` `🔸 Stale`
 - [Messer](https://github.com/jakobbjelver/messer-swipe) - Swipe through your library, match with friends in a session, and find something everyone wants to watch.
