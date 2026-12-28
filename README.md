@@ -83,6 +83,7 @@
 ### ▶️ Playback
 
 <!-- sort list:plugins-playback -->
+- [IntroHater](https://github.com/introhaterapp/IntroHater) - Media segments provider backed by a shared community database of intro, recap, and credits timestamps that also serves Stremio, Emby, Kodi, mpv, and a browser extension. Timestamps only, no local fingerprinting.
 - [intro-skipper](https://github.com/intro-skipper/intro-skipper) - Fingerprint audio to automatically detect intro and outro segments in Jellyfin. `✅ JF12`
 - [jellyfin-alexa-plugin](https://github.com/paoloantinori/jellyfin-alexa-plugin) - Alexa skill for voice-controlled playback across 17 locales, including live TV, audiobooks with resume, and photo slideshows on Echo Show.
 - [jellyfin-plugin-cinemamode](https://github.com/CherryFloors/jellyfin-plugin-cinemamode) - Enables Jellyfin's Cinema Mode with local trailers and pre-rolls.
