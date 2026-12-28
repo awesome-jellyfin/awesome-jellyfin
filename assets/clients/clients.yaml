@@ -663,6 +663,9 @@ clients:
       - type: shield
         label: Microsoft Store
         url: https://apps.microsoft.com/detail/9N0W69SNGS3S
+      - type: shield
+        icon: Amazon
+        url: https://www.amazon.com/dp/B0HTPS1FGV
 
   - name: JellySee
     targets: [AppleTV]
