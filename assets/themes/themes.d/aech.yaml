@@ -1,0 +1,17 @@
+# yaml-language-server: $schema=../schema.json
+owners:
+  - reivering
+name: Aech
+author: reivering
+author_url: https://github.com/reivering
+repo: https://github.com/reivering/aech
+description: A black, artwork-first theme with liquid glass, posters that open into their wide artwork, Top 10 rows and its own login page.
+versions:
+  - "12"
+note: Made for Jellyfin 12.4 in Docker. Installs with a script that changes the web client's files, so run it again after every Jellyfin update.
+requires_js: true
+screenshots:
+  - https://raw.githubusercontent.com/reivering/aech/main/docs/home.jpg
+  - https://raw.githubusercontent.com/reivering/aech/main/docs/login.jpg
+  - https://raw.githubusercontent.com/reivering/aech/main/docs/details.jpg
+variants: []
