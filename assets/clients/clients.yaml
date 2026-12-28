@@ -929,6 +929,20 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: "Laterna"
+    targets: [Browser]
+    website: https://laterna.fr/en/
+    oss: https://github.com/LK59/laterna
+    official: false
+    price:
+      free: true
+    downloads:
+      - type: shield
+        label: Docker
+        content: ghcr.io
+        icon: Docker
+        url: https://github.com/LK59/laterna/pkgs/container/laterna
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
