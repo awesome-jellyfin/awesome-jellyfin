@@ -283,6 +283,7 @@
 
 <!-- sort list:tools-import -->
 - [calibre2jellyfin](https://github.com/shawn61cp/calibre2jellyfin) - Python script to construct a Jellyfin ebook library from a Calibre library.
+- [Headstarr](https://github.com/Headstarr/Headstarr) - Makes movies and episodes playable in Jellyfin while qBittorrent is still downloading them, then swaps in the finished files once Radarr or Sonarr import them.
 - [trailarr](https://github.com/nandyalu/trailarr) - Manages trailer downloads for your Radarr and Sonarr libraries.
 - [trailerfin](https://github.com/Pukabyte/trailerfin) - Automatically retrieves and creates STRM links to IMDb trailers and places them in the backdrops folder to view trailers on the details page. `🔸 Stale`
 - [ytdlp2STRM](https://github.com/fe80Grau/ytdlp2STRM) - Streams YouTube, Twitch and more via yt-dlp to Jellyfin.
