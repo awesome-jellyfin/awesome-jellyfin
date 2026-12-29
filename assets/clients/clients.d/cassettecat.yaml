@@ -1,0 +1,28 @@
+# yaml-language-server: $schema=../schema.json
+owners:
+  - samyyy2311
+
+clients:
+  - name: "CassetteCat"
+    targets: [Android]
+    types: [Music]
+    website: https://cassettecat.caffeinelabs.in/
+    oss: https://github.com/samyyy2311/CassetteCat
+    downloads:
+      - type: google-play
+        id: in.caffeinelabs.cassettecat
+      - type: github
+        owner: samyyy2311
+        repo: CassetteCat
+  - name: "CassetteCat Desktop"
+    targets: [Windows, Linux]
+    types: [Music]
+    website: https://cassettecat.caffeinelabs.in/desktop
+    oss: https://github.com/samyyy2311/CassetteCat-Desktop
+    downloads:
+      - type: shield
+        label: Microsoft Store
+        url: https://apps.microsoft.com/detail/9NXNRR95X3K0
+      - type: github
+        owner: samyyy2311
+        repo: CassetteCat-Desktop
