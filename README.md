@@ -306,6 +306,7 @@
 - [quality-gate-encoder](https://github.com/GeiserX/quality-gate-encoder) - Runs alongside your library and makes a 720p HEVC, H.264, or AV1 copy of each file using Intel or NVIDIA GPU, so remote viewers can direct play instead of transcoding live.
 - [Tracearr](https://github.com/connorgallopo/Tracearr) - Real-time Jellyfin monitoring dashboard for tracking streams and detecting account sharing.
 - [Universal Plugin Repo](https://github.com/0belous/Jellyfin-Universal-Plugin-Repo) - Consolidates many plugin repositories to create a universal catalogue.
+- [VODUM](https://github.com/Nexius2/VODUM) - Self-hosted management dashboard for Jellyfin and Plex with multi-server monitoring, user management, access policies, automated collections, and Radarr/Sonarr integration.
 - [xsrv.jellyfin](https://github.com/nodiscc/xsrv/tree/master/roles/jellyfin) - Ansible role to deploy and configure Jellyfin.
 
 
