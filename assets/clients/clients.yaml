@@ -929,6 +929,17 @@ clients:
         color: blue
         url: https://testflight.apple.com/join/XDc6gVXc
 
+  - name: Zenith Player
+    targets: [Windows, Linux, macOS]
+    types: [Music]
+    website: https://zenithplayer.me/
+    oss: https://github.com/tonieninja/zenith-player
+    official: false
+    downloads:
+      - type: github
+        owner: tonieninja
+        repo: zenith-player
+
 targets:
   - key: Browser
     display: "🌎 Browser-Based"
