@@ -297,6 +297,17 @@ settings:
       :root {
         --jt-library-labels: none;
       }
+  - id: hide-scroll-arrows
+    label: Hide the arrows above rows
+    description: With a mouse, they scroll a row that is wider than the screen.
+    type: toggle
+    group: cards
+    default: false
+    page: home
+    css: |-
+      :root {
+        --jt-scroll-arrows: none;
+      }
   - id: backdrop-height
     label: Height of the backdrop picture
     description: In wide windows. Jellyfin's own is 40.
