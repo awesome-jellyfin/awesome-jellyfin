@@ -1,0 +1,14 @@
+# yaml-language-server: $schema=../schema.json
+owners:
+  - darkejon
+
+clients:
+  - name: "JellyMold"
+    targets: [iOS, AppleTV]
+    website: https://jellymold.app
+    price:
+      free: true
+      paid: true
+    downloads:
+      - type: app-store
+        id: "6813179451"
