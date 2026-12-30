@@ -278,17 +278,6 @@ clients:
         owner: prayag17
         repo: Blink
 
-  - name: "AFinity"
-    targets: [Android]
-    oss: https://github.com/MakD/AFinity
-    official: false
-    beta: true
-    website: https://afinity.vercel.app
-    downloads:
-      - type: github
-        owner: MakD
-        repo: AFinity
-
   - name: "JellyBook"
     targets: [Android, iOS]
     types: [Reader]
