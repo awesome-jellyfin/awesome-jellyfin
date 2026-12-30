@@ -83,6 +83,7 @@
 ### ▶️ Playback
 
 <!-- sort list:plugins-playback -->
+- [cleanyfin](https://github.com/cybersader/cleanyfin) - Lets a household mark scenes by category, such as violence or nudity, and skips them during playback using Media Segments. Video files are never changed. `🔹 Beta` `✅ JF12`
 - [intro-skipper](https://github.com/intro-skipper/intro-skipper) - Fingerprint audio to automatically detect intro and outro segments in Jellyfin. `✅ JF12`
 - [jellyfin-alexa-plugin](https://github.com/paoloantinori/jellyfin-alexa-plugin) - Alexa skill for voice-controlled playback across 17 locales, including live TV, audiobooks with resume, and photo slideshows on Echo Show.
 - [jellyfin-plugin-cinemamode](https://github.com/CherryFloors/jellyfin-plugin-cinemamode) - Enables Jellyfin's Cinema Mode with local trailers and pre-rolls.
