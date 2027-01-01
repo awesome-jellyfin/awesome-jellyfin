@@ -1,0 +1,42 @@
+# yaml-language-server: $schema=../schema.json
+owners:
+  - Osysyy
+name: Ember for Jellyfin
+author: Osysyy
+author_url: https://github.com/Osysyy
+repo: https://github.com/Osysyy/jellyfin-ember
+description: A dark, picture-first theme for computers, phones and TVs, with rounded posters, clear highlights and one soft orange accent.
+versions:
+  - "12"
+note: The CSS works on its own. The home banner, library filters, phone tab bar and Surprise me wheel in the screenshots also need a script, added with the JavaScript Injector plugin. See the repository for the steps.
+screenshots:
+  - url: https://raw.githubusercontent.com/Osysyy/jellyfin-ember/main/docs/home.jpg
+    title: Home
+    description: With the optional script.
+  - url: https://raw.githubusercontent.com/Osysyy/jellyfin-ember/main/docs/movies.jpg
+    title: Movies with filters
+    description: With the optional script.
+  - url: https://raw.githubusercontent.com/Osysyy/jellyfin-ember/main/docs/surprise-me.jpg
+    title: Surprise me
+    description: A wheel of posters that picks something to watch. With the optional script.
+  - url: https://raw.githubusercontent.com/Osysyy/jellyfin-ember/main/docs/tv.jpg
+    title: Movies on a TV
+    description: With the optional script.
+variants:
+  - id: default
+    name: Ember
+    css: |-
+      @import url("https://cdn.jsdelivr.net/gh/Osysyy/jellyfin-ember@1/dist/ember.css");
+settings:
+  - id: accent
+    label: Accent
+    description: Text on the accent is always black, so pick a light color.
+    type: color
+    default: "#f2955c"
+    css: |-
+      html:root {
+        --hm-accent: {{ value }};
+        --hm-accent-hover: {{ value | mix "#ffffff" 0.25 }};
+        --hm-accent-press: {{ value | shade -25 }};
+        --hm-accent-rgb: {{ value | r }} {{ value | g }} {{ value | b }};
+      }
