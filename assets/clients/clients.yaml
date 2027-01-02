@@ -941,7 +941,7 @@ clients:
         url: https://testflight.apple.com/join/XDc6gVXc
 
   - name: "Yonto Player"
-    targets: [Android, AndroidTV]
+    targets: [Android, AndroidTV, Windows, Linux, macOS]
     website: https://player.yonto.app
     official: false
     price:
